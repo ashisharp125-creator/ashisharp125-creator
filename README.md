@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Ashish
 
 BTech Computer Science and Engineering Student at IIIT Manipur.
-I am building my foundation in C++|Data Structure and Algorithm | full stack Web development , one project at a time.
+Building my foundation in C++ | Data Structure and Algorithm | full stack Web development , one project at a time.
 
 
 ---
@@ -19,7 +19,7 @@ I am building my foundation in C++|Data Structure and Algorithm | full stack Web
 
 ## 🚀 Currently
 
-- Solving problem on LeetCode
+- Solving problems on LeetCode
 
 
 ---
