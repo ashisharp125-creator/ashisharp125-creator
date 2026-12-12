@@ -19,7 +19,7 @@ Building my foundation in C++ | Data Structure and Algorithm | full stack Web de
 
 ## 🚀 Currently
 
-- Solving problems on LeetCode
+- Strengthening DSA fundamentals through LeetCode practice
 
 
 ---
